@@ -4,8 +4,12 @@ public class DoublyLl {
         dll.insertEnd(100);
         dll.insertEnd(200);
         dll.insertEnd(300);
-        dll.insertStart(50);
-        dll.insertStart(25);
+        dll.insertEnd(350);
+        dll.insertStart(450);
+        dll.insertEnd(550);
+        dll.insertStart(650);
+        dll.insertStart(700);
+        dll.insertStart(750);
         dll.traversalfor();
         dll.traversalback();
         dll.insertAtPos(500,2);
